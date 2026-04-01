@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+download_log.csv
+network_report.txt
+network_analysis.png
+dashboard.html
+dashboard_preview.html
